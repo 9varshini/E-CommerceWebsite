@@ -1,0 +1,50 @@
+1. Overview
+
+This project is a web-based e-commerce platform built with a modern frontend stack.
+It provides product browsing, cart management, and checkout functionality with a clean, futuristic UI.
+
+2. Architecture Summary
+Frontend Framework: React (built with Vite)
+Styling: CSS with glassmorphism and neon effects
+Routing: React Router for page navigation
+State Management: React Context API (for cart and products)
+Data Handling: API layer with mock data fallback
+Deployment Target: GitHub Pages or Netlify
+
+3. Folder Structure
+project-root/
+ ├── public/
+ ├── src/
+ │    ├── components/
+ │    ├── context/
+ │    ├── pages/
+ │    ├── services/
+ │    ├── styles/
+ │    ├── routes.jsx
+ │    └── main.jsx
+ ├── package.json
+ ├── index.html
+ └── vite.config.js
+
+4. Data Flow
+Components interact with the context to manage shared state (products, cart).
+Context calls the API layer (api.js), which fetches data from either:
+Mock data (mockData.js) or a real backend API via environment variables.
+The UI updates reactively as data or state changes.
+
+5. Key Modules
+ProductContext: Handles product fetching and caching.
+CartContext: Manages items, quantity, and total cost.
+Routes.jsx: Defines navigation for home, product list, cart, and checkout pages.
+API Layer: Switches between mock and real endpoints.
+
+6. Security & Performance
+Sanitized API responses.
+Lazy-loaded pages for faster initial load.
+Responsive and optimized assets.
+
+7. Future Enhancements
+Integrate real backend APIs.
+Add user authentication.
+Implement payment gateway.
+Enable admin dashboard for inventory control.
